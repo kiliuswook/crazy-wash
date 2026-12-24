@@ -1,0 +1,15 @@
+{
+  "name": "크레이지 워시",
+  "short_name": "크레이지 워시",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#061d2a",
+  "theme_color": "#061d2a",
+  "icons": [
+    {"src": "index.icon.png", "sizes": "128x128", "type": "image/png"},
+    {"src": "index.apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}
+  ]
+}
